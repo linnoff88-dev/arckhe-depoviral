@@ -1,35 +1,36 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="../../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>depoviral — tu avatar reacciona a un testimonio real en un video vertical</title>
 <meta name="description" content="Comenta historias reales en videos verticales sin grabarte. La persona habla con su propia voz, tu avatar comenta y la fuente aparece en pantalla. Kit gratis.">
 <meta property="og:title" content="depoviral: una historia real atrapa. La persona cuenta lo que vivió. Tu avatar comenta.">
-<meta property="og:description" content="Convierte un testimonio real ya publicado en un video vertical de reacción de 1 minuto, con un fragmento original, un titular y el crédito a la fuente. Gratis en inema.club.">
-<meta property="og:image" content="https://inematds.github.io/depoviral/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/depoviral/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/depoviral/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/depoviral/guia/es/">
+<meta property="og:description" content="Convierte un testimonio real ya publicado en un video vertical de reacción de 1 minuto, con un fragmento original, un titular y el crédito a la fuente. Gratis en arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-depoviral/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-depoviral/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-depoviral/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-depoviral/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
-    --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a; --dash:#4b4b5a;
+    --txt:#e8e6e0; --mut:#9a97a8;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#1a1a2e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -280,30 +281,30 @@
   .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
 
 /* só as cenas deste guia */
-.cel{position:relative;width:min(230px,100%);aspect-ratio:9/16;margin:0 auto;border:2px solid var(--line);border-radius:18px;overflow:hidden;background:#0c0c10;display:flex;flex-direction:column}
-.cel-faixa{background:#FACC15;color:#1a1206;font:800 .62rem Sora,sans-serif;text-align:center;padding:6px 4px;letter-spacing:.04em}
+.cel{position:relative;width:min(230px,100%);aspect-ratio:9/16;margin:0 auto;border:2px solid var(--line);border-radius:18px;overflow:hidden;background:#0a0a14;display:flex;flex-direction:column}
+.cel-faixa{background:#6C67BD;color:#0a0a14;font:800 .62rem Sora,sans-serif;text-align:center;padding:6px 4px;letter-spacing:.04em}
 .cel-cima,.cel-baixo{flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:8px;background:linear-gradient(160deg,#3a2a3a,#1b1b24)}
-.cel-baixo{background:linear-gradient(160deg,#20303a,#14141b);border-top:2px solid #FACC15}
-.cred{font:700 .52rem Sora,sans-serif;color:#e9e9ee;opacity:.85}
+.cel-baixo{background:linear-gradient(160deg,#20303a,#14141f);border-top:2px solid #6C67BD}
+.cred{font:700 .52rem Sora,sans-serif;color:#e8e6e0;opacity:.85}
 .fala{font:800 .72rem Sora,sans-serif;color:#fff;text-align:center}
 .cel-capa{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 8px 26px;background:linear-gradient(transparent 30%,rgba(0,0,0,.85));font:900 1.3rem/1.05 Sora,sans-serif;color:#fff;text-align:center}
-.cel-capa .am{background:#FACC15;color:#1a1206;padding:2px 6px;margin-top:4px}
+.cel-capa .am{background:#6C67BD;color:#0a0a14;padding:2px 6px;margin-top:4px}
 .scan .cel-capa.on:not(.cur){opacity:0}
 .cel-clip{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:8px 8px 60px;background:linear-gradient(160deg,#3a2a3a,#1b1b24)}
 .scan .cel-clip:not(.cur){opacity:0}
 .cel-rel{text-align:center;font:600 .8rem Sora,sans-serif;color:var(--mut);margin-top:10px}
 .sinais{display:grid;gap:12px}
-.faixa-uma{position:relative;height:30px;border-radius:6px;overflow:hidden;background:#0c0c10}
-.faixa-uma span{position:absolute;inset:0;display:grid;place-items:center;background:#FACC15;color:#1a1206;font:800 .78rem Sora,sans-serif;letter-spacing:.04em}
+.faixa-uma{position:relative;height:30px;border-radius:6px;overflow:hidden;background:#0a0a14}
+.faixa-uma span{position:absolute;inset:0;display:grid;place-items:center;background:#6C67BD;color:#0a0a14;font:800 .78rem Sora,sans-serif;letter-spacing:.04em}
 .scan .faixa-uma span:not(.on){opacity:0}
-.cartao3{display:flex;align-items:baseline;justify-content:center;gap:10px;background:#0c0c10;border:1px solid var(--line);border-radius:12px;padding:10px}
+.cartao3{display:flex;align-items:baseline;justify-content:center;gap:10px;background:#0a0a14;border:1px solid var(--line);border-radius:12px;padding:10px}
 .cartao3 b{font:900 2.4rem Sora,sans-serif;color:#fff}
-.cartao3 span{font:900 1.3rem Sora,sans-serif;background:#FACC15;color:#1a1206;padding:2px 10px;border-radius:6px}
+.cartao3 span{font:900 1.3rem Sora,sans-serif;background:#6C67BD;color:#0a0a14;padding:2px 10px;border-radius:6px}
 .trilha{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .trilha li{display:grid;gap:4px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card)}
-.trilha li i{font:800 .72rem Sora,sans-serif;font-style:normal;background:#FACC15;color:#1a1206;padding:3px 8px;border-radius:4px;justify-self:start}
+.trilha li i{font:800 .72rem Sora,sans-serif;font-style:normal;background:#6C67BD;color:#0a0a14;padding:3px 8px;border-radius:4px;justify-self:start}
 .trilha li span{font-size:.88rem}
-.trilha li.cur{border-color:#FACC15}
+.trilha li.cur{border-color:#6C67BD}
 .trilhas{display:grid;gap:12px}
 .tri{display:grid;gap:4px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card)}
 .tri .rot{font:700 .78rem Sora,sans-serif}
@@ -313,7 +314,7 @@
 .onda.alta i{background:#EC4899}
 .onda.alta i:nth-child(3n){height:90%}.onda.alta i:nth-child(3n+1){height:55%}.onda.alta i:nth-child(3n+2){height:75%}
 .onda.baixa i:nth-child(2n){height:28%}.onda.baixa i:nth-child(2n+1){height:16%}
-.aviso-dub{font:700 .78rem Sora,sans-serif;border-left:3px solid #FACC15;padding:6px 10px;background:#0c0c10;color:#e9e9ee;border-radius:4px}
+.aviso-dub{font:700 .78rem Sora,sans-serif;border-left:3px solid #6C67BD;padding:6px 10px;background:#0a0a14;color:#e8e6e0;border-radius:4px}
 .labios{font-size:.86rem;margin:0}
 .prova-img{width:min(220px,100%);height:auto;border-radius:12px;display:block;margin:10px auto 0;border:1px solid var(--line)}
 .legenda{font-size:.85rem;color:var(--mut);text-align:center;margin-top:6px}
@@ -329,9 +330,7 @@
   <span class="marca">
     <a class="logo" href="#top">🎬 depoviral</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Secciones"><a href="#jeitos">3 formatos</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#video">Videos</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
@@ -525,7 +524,7 @@
 <tr><th>Voz de la persona</th><td>voz original, con subtítulos en portugués</td><td>voz original, con subtítulos en portugués</td><td>voz generada en portugués, con la original de fondo</td></tr>
 <tr><th>Aviso en pantalla</th><td>crédito de la fuente</td><td>crédito de la fuente</td><td>crédito + "doblado al portugués"</td></tr>
 <tr><th>Cómo se organiza</th><td>titular, fragmento, comentario</td><td>3 señales, franja que cambia</td><td>titular, fragmento doblado, comentario</td></tr>
-<tr><th>Dónde se publicó</th><td>canal INEMA FTD en YouTube</td><td>canal INEMA FTD en YouTube</td><td>canal INEMA TDS en YouTube</td></tr>
+<tr><th>Dónde se publicó</th><td>canal ARCKHÉ AI FTD en YouTube</td><td>canal ARCKHÉ AI FTD en YouTube</td><td>canal ARCKHÉ AI en YouTube</td></tr>
 </tbody>
 </table>
 </div>
@@ -612,7 +611,7 @@
 <ul class="lista sim">
 <li><div><strong>Una computadora con tarjeta gráfica que se mantenga encendida durante el proceso.</strong><span>La transcripción y el doblaje se hacen en tu computadora, sin enviar el video a otro lugar. Se probó el 14 de diciembre de 2026 en una computadora con Linux y una tarjeta gráfica NVIDIA. No se probó en Windows ni en Mac.</span></div></li>
 <li><div><strong>Claude Code o Codex.</strong><span>Son herramientas de IA que pueden modificar archivos y ejecutar programas en tu computadora. Por lo general, te piden permiso antes. Funcionan con tu suscripción de pago. El sitio oficial de cada herramienta explica cómo instalarla: <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> y <a href="https://openai.com/codex/" target="_blank" rel="noopener">Codex</a>.</span></div></li>
-<li><div><strong>inemavox, otro kit gratuito de INEMA.</strong><span>Descarga y transcribe el video, y genera la voz del doblaje. Está en <a href="https://github.com/inematds/inemavox" target="_blank" rel="noopener">github.com/inematds/inemavox</a>. La instrucción de esta página le pide a tu IA que lo instale. Para doblar, también necesitas una grabación corta de tu voz o de la voz de otra persona que te haya dado permiso.</span></div></li>
+<li><div><strong>inemavox, otro kit gratuito de ARCKHÉ AI.</strong><span>Descarga y transcribe el video, y genera la voz del doblaje. Está en <a href="https://github.com/linnoff88-dev/inemavox" target="_blank" rel="noopener">github.com/linnoff88-dev/inemavox</a>. La instrucción de esta página le pide a tu IA que lo instale. Para doblar, también necesitas una grabación corta de tu voz o de la voz de otra persona que te haya dado permiso.</span></div></li>
 <li><div><strong>Un avatar tuyo en HeyGen.</strong><span>HeyGen es de pago. Puedes consultar el precio en su sitio web. El kit usa el estudio de HeyGen con tu suscripción.</span></div></li>
 <li><div><strong>Un testimonio público con enlace.</strong><span>Una persona real cuenta su propia historia.</span></div></li>
 </ul>
@@ -643,13 +642,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
 </div>
-<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/depoviral (el README, el PLAYBOOK.md, el PLANO.md y la carpeta motor). Explícame en palabras sencillas cómo el motor convierte un testimonio real ya publicado en un video vertical de reacción. Explícame también qué reglas sigue: el testimonio debe ser de una persona real, cada fragmento debe citarse palabra por palabra e indicar el segundo exacto en el video original, el crédito de la fuente debe aparecer en pantalla, la IA no puede generar el rostro de la persona ni imitar su voz y, si hay doblaje, debe indicarse. No instales ni cambies nada hasta que te diga que sí. Cuando te dé permiso, revisa qué le falta a mi computadora para descargar, transcribir y editar el video. Para descargar, transcribir y doblar se necesita otro repositorio, https://github.com/inematds/inemavox. Instálalo también cuando te dé permiso. Ajusta las rutas de las carpetas y el archivo de voz para el doblaje, que corresponden a la computadora del autor. Dime dónde usa el motor los recursos del autor que debo reemplazar por los míos (los créditos «EMILY HONG» y «OPINIÃO · Nei Maldaner» tal como aparecen en el código, el avatar, el bot y los canales). Espera a que te dé permiso para reemplazarlos. Luego, cuando pegue el enlace a un testimonio, escribe el guion con los fragmentos citados palabra por palabra y el segundo exacto de cada uno. Muéstrame el guion antes de generar cualquier video.</pre>
+<pre id="pedidoTxt">Lee el repositorio https://github.com/linnoff88-dev/arckhe-depoviral (el README, el PLAYBOOK.md, el PLANO.md y la carpeta motor). Explícame en palabras sencillas cómo el motor convierte un testimonio real ya publicado en un video vertical de reacción. Explícame también qué reglas sigue: el testimonio debe ser de una persona real, cada fragmento debe citarse palabra por palabra e indicar el segundo exacto en el video original, el crédito de la fuente debe aparecer en pantalla, la IA no puede generar el rostro de la persona ni imitar su voz y, si hay doblaje, debe indicarse. No instales ni cambies nada hasta que te diga que sí. Cuando te dé permiso, revisa qué le falta a mi computadora para descargar, transcribir y editar el video. Para descargar, transcribir y doblar se necesita otro repositorio, https://github.com/linnoff88-dev/inemavox. Instálalo también cuando te dé permiso. Ajusta las rutas de las carpetas y el archivo de voz para el doblaje, que corresponden a la computadora del autor. Dime dónde usa el motor los recursos del autor que debo reemplazar por los míos (los créditos «EMILY HONG» y «OPINIÃO · Nei Maldaner» tal como aparecen en el código, el avatar, el bot y los canales). Espera a que te dé permiso para reemplazarlos. Luego, cuando pegue el enlace a un testimonio, escribe el guion con los fragmentos citados palabra por palabra y el segundo exacto de cada uno. Muéstrame el guion antes de generar cualquier video.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
 <div class="bloco"><h3>¿Solo quieres ver cómo funciona, sin instalar nada?</h3><p class="mut">Mira los 3 videos publicados en la sección <a href="#video">Videos</a> de esta misma página.</p></div>
-<div class="bloco"><h3>¿Dónde lo descargas?</h3><p class="mut">El motor se ejecuta en tu computadora directamente desde el código, sin instalador. El repositorio (la carpeta pública con el código del kit) está en <a href="https://github.com/inematds/depoviral" target="_blank" rel="noopener">github.com/inematds/depoviral</a>. También usa <a href="https://github.com/inematds/inemavox" target="_blank" rel="noopener">inemavox</a> para descargar, transcribir y doblar los videos.</p></div>
-<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">En el <a href="https://github.com/inematds/depoviral/blob/main/README.es.md" target="_blank" rel="noopener">README</a>, el manual técnico del kit, encontrarás los comandos y los archivos. Si quieres armarlo desde cero, sigue los pasos del <a href="https://github.com/inematds/depoviral/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">guía paso a paso</a> (en portugués).</p></div>
+<div class="bloco"><h3>¿Dónde lo descargas?</h3><p class="mut">El motor se ejecuta en tu computadora directamente desde el código, sin instalador. El repositorio (la carpeta pública con el código del kit) está en <a href="https://github.com/linnoff88-dev/arckhe-depoviral" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-depoviral</a>. También usa <a href="https://github.com/linnoff88-dev/inemavox" target="_blank" rel="noopener">inemavox</a> para descargar, transcribir y doblar los videos.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">En el <a href="https://github.com/linnoff88-dev/arckhe-depoviral/blob/main/README.es.md" target="_blank" rel="noopener">README</a>, el manual técnico del kit, encontrarás los comandos y los archivos. Si quieres armarlo desde cero, sigue los pasos del <a href="https://github.com/linnoff88-dev/arckhe-depoviral/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">guía paso a paso</a> (en portugués).</p></div>
 </div>
 </div></div></section>
 
@@ -659,7 +658,7 @@
 </div><div class="wrap">
 
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
-<style>.gv{--gv-a:var(--amb,var(--fill,#FACC15));--gv-l:var(--line,#272730);--gv-c:var(--card,#16161e);--gv-m:var(--mut,#9a9aa6);margin-top:22px}.gv-grp+.gv-grp{margin-top:44px;padding-top:30px;border-top:1px solid var(--gv-l)}.gv h3{font-family:inherit;font-size:1.15rem;font-weight:700;margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.gv h3:before{content:"";width:4px;height:1em;border-radius:2px;background:var(--gv-a);align-self:center}.gv-n{font-size:.8rem;font-weight:500;color:var(--gv-m)}.gv-ex{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;max-width:1100px}.gv-ex.gv-1{grid-template-columns:minmax(0,860px)}.gv-o{font-size:.75rem;color:var(--gv-m);font-weight:400;margin-left:6px}.gv-g{display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.gv-g.gv-s{grid-template-columns:repeat(auto-fill,minmax(150px,190px))}.gv-c{margin:0;min-width:0}.gv-v{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gv-l);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;padding:0}.gv-s .gv-v{aspect-ratio:9/16}.gv-ex>.gv-c:first-child .gv-v{border-radius:16px}.gv-v img{width:100%;height:100%;object-fit:cover;display:block}.gv-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.gv-p{position:absolute;left:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:var(--gv-a);box-shadow:0 3px 14px rgba(0,0,0,.55);transition:transform .15s}.gv-v:hover .gv-p{transform:scale(1.1)}.gv-ex>.gv-c:first-child .gv-p{width:56px;height:56px;left:14px;bottom:14px}.gv-p:after{content:"";position:absolute;left:16px;top:12px;border-left:14px solid #0c0c10;border-top:9px solid transparent;border-bottom:9px solid transparent}.gv-ex>.gv-c:first-child .gv-p:after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}.gv-t{margin:8px 2px 0;font-size:.88rem;line-height:1.35;color:var(--txt,#e9e9ee)}.gv-ex>.gv-c:first-child .gv-t{font-size:1rem}.gv-r{display:flex;gap:12px;align-items:center;border:1px solid var(--gv-l);border-radius:12px;background:var(--gv-c);padding:8px;text-decoration:none;color:inherit}.gv-r img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.gv-r span{font-size:.9rem;line-height:1.35}@media(max-width:700px){.gv-ex{grid-template-columns:1fr}.gv-grp+.gv-grp{margin-top:34px;padding-top:24px}}@media(max-width:600px){.gv-g.gv-s{grid-template-columns:1fr 1fr}.gv-t{font-size:.82rem}.gv-r img{width:96px}}</style><div class="gv"><div class="gv-grp"><h3>Lo que produce<span class="gv-n">3</span><span class="gv-o">(en portugués)</span></h3><div class="gv-g gv-s"><div class="gv-c"><button type="button" class="gv-v" data-id="zKZDv3Xsmtc" aria-label="Ver: Demitida pela IA, mas agora empreendedora: a virada da Emily"><img src="https://i.ytimg.com/vi/zKZDv3Xsmtc/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/zKZDv3Xsmtc/hqdefault.jpg'"><span class="gv-p"></span></button><p class="gv-t">Demitida pela IA, mas agora empreendedora: a virada da Emily</p></div><div class="gv-c"><button type="button" class="gv-v" data-id="ajjtAqAT9ps" aria-label="Ver: “A IA destruiu meu futuro”: 3 sinais de que o seu trabalho está encolhendo"><img src="https://i.ytimg.com/vi/ajjtAqAT9ps/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ajjtAqAT9ps/hqdefault.jpg'"><span class="gv-p"></span></button><p class="gv-t">“A IA destruiu meu futuro”: 3 sinais de que o seu trabalho está encolhendo</p></div><div class="gv-c"><button type="button" class="gv-v" data-id="E8Fvu1GKbuU" aria-label="Ver: A IA destruiu o futuro dela, e ninguém a demitiu"><img src="https://i.ytimg.com/vi/E8Fvu1GKbuU/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/E8Fvu1GKbuU/hqdefault.jpg'"><span class="gv-p"></span></button><p class="gv-t">A IA destruiu o futuro dela, e ninguém a demitiu</p></div></div></div></div><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".gv-v");if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"";b.appendChild(f);});</script>
+<style>.gv{--gv-a:var(--amb,var(--fill,#6C67BD));--gv-l:var(--line,#26263a);--gv-c:var(--card,#1a1a2e);--gv-m:var(--mut,#9a97a8);margin-top:22px}.gv-grp+.gv-grp{margin-top:44px;padding-top:30px;border-top:1px solid var(--gv-l)}.gv h3{font-family:inherit;font-size:1.15rem;font-weight:700;margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.gv h3:before{content:"";width:4px;height:1em;border-radius:2px;background:var(--gv-a);align-self:center}.gv-n{font-size:.8rem;font-weight:500;color:var(--gv-m)}.gv-ex{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;max-width:1100px}.gv-ex.gv-1{grid-template-columns:minmax(0,860px)}.gv-o{font-size:.75rem;color:var(--gv-m);font-weight:400;margin-left:6px}.gv-g{display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.gv-g.gv-s{grid-template-columns:repeat(auto-fill,minmax(150px,190px))}.gv-c{margin:0;min-width:0}.gv-v{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gv-l);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;padding:0}.gv-s .gv-v{aspect-ratio:9/16}.gv-ex>.gv-c:first-child .gv-v{border-radius:16px}.gv-v img{width:100%;height:100%;object-fit:cover;display:block}.gv-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.gv-p{position:absolute;left:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:var(--gv-a);box-shadow:0 3px 14px rgba(0,0,0,.55);transition:transform .15s}.gv-v:hover .gv-p{transform:scale(1.1)}.gv-ex>.gv-c:first-child .gv-p{width:56px;height:56px;left:14px;bottom:14px}.gv-p:after{content:"";position:absolute;left:16px;top:12px;border-left:14px solid #0a0a14;border-top:9px solid transparent;border-bottom:9px solid transparent}.gv-ex>.gv-c:first-child .gv-p:after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}.gv-t{margin:8px 2px 0;font-size:.88rem;line-height:1.35;color:var(--txt,#e8e6e0)}.gv-ex>.gv-c:first-child .gv-t{font-size:1rem}.gv-r{display:flex;gap:12px;align-items:center;border:1px solid var(--gv-l);border-radius:12px;background:var(--gv-c);padding:8px;text-decoration:none;color:inherit}.gv-r img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.gv-r span{font-size:.9rem;line-height:1.35}@media(max-width:700px){.gv-ex{grid-template-columns:1fr}.gv-grp+.gv-grp{margin-top:34px;padding-top:24px}}@media(max-width:600px){.gv-g.gv-s{grid-template-columns:1fr 1fr}.gv-t{font-size:.82rem}.gv-r img{width:96px}}</style><div class="gv"><div class="gv-grp"><h3>Lo que produce<span class="gv-n">3</span><span class="gv-o">(en portugués)</span></h3><div class="gv-g gv-s"><div class="gv-c"><button type="button" class="gv-v" data-id="zKZDv3Xsmtc" aria-label="Ver: Demitida pela IA, mas agora empreendedora: a virada da Emily"><img src="https://i.ytimg.com/vi/zKZDv3Xsmtc/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/zKZDv3Xsmtc/hqdefault.jpg'"><span class="gv-p"></span></button><p class="gv-t">Demitida pela IA, mas agora empreendedora: a virada da Emily</p></div><div class="gv-c"><button type="button" class="gv-v" data-id="ajjtAqAT9ps" aria-label="Ver: “A IA destruiu meu futuro”: 3 sinais de que o seu trabalho está encolhendo"><img src="https://i.ytimg.com/vi/ajjtAqAT9ps/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ajjtAqAT9ps/hqdefault.jpg'"><span class="gv-p"></span></button><p class="gv-t">“A IA destruiu meu futuro”: 3 sinais de que o seu trabalho está encolhendo</p></div><div class="gv-c"><button type="button" class="gv-v" data-id="E8Fvu1GKbuU" aria-label="Ver: A IA destruiu o futuro dela, e ninguém a demitiu"><img src="https://i.ytimg.com/vi/E8Fvu1GKbuU/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/E8Fvu1GKbuU/hqdefault.jpg'"><span class="gv-p"></span></button><p class="gv-t">A IA destruiu o futuro dela, e ninguém a demitiu</p></div></div></div></div><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".gv-v");if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"";b.appendChild(f);});</script>
 <!-- VIDEOS:FIM --></div></section>
 
 
@@ -669,7 +668,7 @@
 <h2>Qué videos produjo el motor y de dónde salió la idea</h2>
 <div class="numeros">
 <div class="numero"><b>585 mil</b><span>vistas del testimonio original de Emily Hong en 3 días, al 12 de diciembre de 2026. Son unas 8 veces las vistas que suelen tener los videos de su canal, que rondan las 72 mil.</span></div>
-<div class="numero"><b>3</b><span>videos hechos con el motor se publicaron en YouTube el 14 de diciembre de 2026: dos en el canal INEMA FTD y uno doblado en INEMA TDS.</span></div>
+<div class="numero"><b>3</b><span>videos hechos con el motor se publicaron en YouTube el 14 de diciembre de 2026: dos en el canal ARCKHÉ AI FTD y uno doblado en ARCKHÉ AI.</span></div>
 <div class="numero"><b>58 s</b><span>dura el video corto, cerca de la meta de 1 minuto. El largo dura 2 min 35 s y el doblado, 1 min 17 s.</span></div>
 </div>
 <div class="quadros">
@@ -698,18 +697,18 @@
 
 <section class="fecho"><div class="wrap">
 <h2>¿Qué historia real comentarías primero?</h2>
-<p>El kit depoviral es gratis en inema.club, directo en internet.</p>
+<p>El kit depoviral es gratis en arckhe, directo en internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Ir a la instrucción</a></div>
-<p class="tresv"><a href="https://github.com/inematds/depoviral/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso, en portugués)</a><a href="https://github.com/inematds/depoviral/blob/main/README.es.md" target="_blank" rel="noopener">Instalación técnica (README)</a><a href="https://github.com/inematds/depoviral" target="_blank" rel="noopener">El kit en GitHub</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-depoviral/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso, en portugués)</a><a href="https://github.com/linnoff88-dev/arckhe-depoviral/blob/main/README.es.md" target="_blank" rel="noopener">Instalación técnica (README)</a><a href="https://github.com/linnoff88-dev/arckhe-depoviral" target="_blank" rel="noopener">El kit en GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>depoviral · kit de INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/depoviral" target="_blank" rel="noopener">GitHub</a>
+    <span>depoviral · kit de ARCKHÉ AI</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-depoviral" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

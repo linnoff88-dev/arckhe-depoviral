@@ -14,4 +14,4 @@
 
 **Nei:** A ferramenta que tirou o trabalho dela também pode ajudar o negócio novo. E você pode fazer parecido. Pega uma coisa que já sabe fazer, acha uma pessoa que precisa disso, e pede ajuda à inteligência artificial para montar a oferta e o preço. Começa pequeno, sem largar tudo.
 
-**Nei:** Tem curso grátis no inema ponto club, direto na internet. E me conta: se você fosse abrir um negócio amanhã, qual seria?
+**Nei:** Tem curso grátis no arckhe ponto club, direto na internet. E me conta: se você fosse abrir um negócio amanhã, qual seria?

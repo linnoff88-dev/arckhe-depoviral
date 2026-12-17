@@ -24,7 +24,7 @@ CASOS = AQUI / "casos.json"; LOG = AQUI / "diario.log"
 VOX, SCR = P / "inemavox", P / "wifi/scripts"
 X3, X3_DB = P / "yt-pub-x3/yt-pub-x3", P / "yt-pub-x3/data/x3.db"
 HEYGEN = P / "explicavideos/engine"
-CANAIS = {"lives3": "INEMA FTD", "lives1": "INEMA TDS"}
+CANAIS = {"lives3": "ARCKHÉ AI FTD", "lives1": "ARCKHÉ AI"}
 UNIDADE = "depoviral-diario"; HORA = "12:00"
 MAX_CASOS = 3; MAX_TENT = 3; MAX_REV = 2; MAX_DUR = 175
 CAR_S = 18.0          # caracteres por segundo da voz do Nei, para estimar antes do avatar
@@ -123,7 +123,7 @@ def candidatos(achados, casos):
     """Filtro que não precisa de IA: duração, público e pessoa ainda não usada."""
     usados = {c.get("canal", "").lower() for c in casos.values()}
     velho = lambda p: bool(re.match(r"(?:[3-9]|\d\d) years?|(?:[3-9]|\d\d)y ", p))
-    ok = [v for v in achados.values() if v["id"] not in casos and v["canal"].lower() not in usados and "inema" not in v["canal"].lower()
+    ok = [v for v in achados.values() if v["id"] not in casos and v["canal"].lower() not in usados and "arckhe" not in v["canal"].lower()
           and 180 <= v["dur"] <= 1800 and v["views"] >= 15000 and not velho(v["publicado"])]
     eu = re.compile(r"\b(i|my|me|i'm|fui|meu|minha|perdi|perd[ií]|mi|am[ií])\b", re.I)   # título em 1ª pessoa na frente: canal grande de análise não ocupa a lista
     return sorted(ok, key=lambda v: (not eu.search(v["titulo"]), -v["views"]))[:60]
@@ -226,7 +226,7 @@ def validar(e):
     for n, v in V.items():
         est = 4.0
         if not v.get("manchete") or len(v["manchete"]) > 4: er.append(f"{n}: manchete de 1 a 4 linhas")
-        if "inema.club" not in v.get("fim", ""): er.append(f"{n}: cartão final sem inema.club")
+        if "arckhe" not in v.get("fim", ""): er.append(f"{n}: cartão final sem arckhe")
         if v["blocos"][0]["tipo"] != "clip": er.append(f"{n}: abre com a pessoa falando (clip)")
         for i, b in enumerate(v["blocos"]):
             if b["tipo"] == "clip":
@@ -258,7 +258,7 @@ def validar(e):
         if not 40 <= est <= MAX_DUR - 10: er.append(f"{n}: duração estimada {est:.0f} s (alvo 55 a 110; teto {MAX_DUR - 10})")
         x = pub.get(n, {}); ds = x.get("descricao", "")
         if not 15 <= len(x.get("titulo", "")) <= 95: er.append(f"{n}: título do YouTube de 15 a 95 caracteres")
-        for q, oq in ((info["url"], "o link do vídeo original"), ("https://inema.club", "https://inema.club"), (info["canal"], "o nome do canal original")):
+        for q, oq in ((info["url"], "o link do vídeo original"), ("https://arckhe", "https://arckhe"), (info["canal"], "o nome do canal original")):
             if q not in ds: er.append(f"{n}: a descrição não traz {oq}")
         if any(b.get("dub") for b in v["blocos"]) and "voz gerada por computador" not in ds: er.append(f"{n}: dublado sem o aviso 'voz gerada por computador' na descrição")
     if not er and " ".join(falas(V["lives1"])) == " ".join(falas(V["lives3"])): er.append("as duas versões têm a mesma fala")
@@ -420,7 +420,7 @@ def rodada(fila=True):
         motivo = f"{type(x).__name__}: {x}"; log(motivo)
         if fila and type(x).__name__ == "CotaEsgotada" and getattr(x, "ate", None): motivo += retoma(x.ate)
     subprocess.run(pl + ["fim", UNIDADE, "falhou", "--edicao", alvo[:10], "--motivo", motivo[:300]])
-    avisa(f"Falhou: depoviral sem vídeo para {alvo} ({len(feitos)} caso(s) tentado(s)) — {motivo[:300]} · ver ~/projetos/depoviral/diario/diario.log"); return 1
+    avisa(f"Falhou: depoviral sem vídeo para {alvo} ({len(feitos)} caso(s) tentado(s)) — {motivo[:300]} · ver ~/projetos/arckhe-depoviral/diario/diario.log"); return 1
 
 
 # ---------- depois de publicar ----------

@@ -1,5 +1,5 @@
 """Terceiro vídeo da Emily. clip com 'dub' = fala dela dublada em português por cima do original baixinho."""
-FIM = '<div class=p>SE VOCÊ FOSSE ABRIR UM NEGÓCIO <span class=y>AMANHÃ</span>, QUAL SERIA?</div><div class=i>inema.club</div><div class=g>curso grátis, direto na internet</div><div class=c>Trechos: “La IA destruyó mi futuro en China…”<br>Emily Hong, YouTube, 09/12/2026 · dublado em português</div>'
+FIM = '<div class=p>SE VOCÊ FOSSE ABRIR UM NEGÓCIO <span class=y>AMANHÃ</span>, QUAL SERIA?</div><div class=i>arckhe</div><div class=g>curso grátis, direto na internet</div><div class=c>Trechos: “La IA destruyó mi futuro en China…”<br>Emily Hong, YouTube, 09/12/2026 · dublado em português</div>'
 N = lambda t, *vis, op=None: dict(tipo="nei", fala=t, op=op, vis=[dict(de=a, img=b, txt=list(c)) for a, b, *c in vis])
 D = lambda ini, fim, foco, dub, **k: dict(tipo="clip", ini=ini, fim=fim, foco=foco, dub=dub, leg=[], **k)
 VIDEOS = {"empreendedora": dict(fim=FIM, cauda=3.5, manchete=["DEMITIDA", "PELA IA", "MAS AGORA", "EMPREENDEDORA"],
@@ -14,6 +14,6 @@ VIDEOS = {"empreendedora": dict(fim=FIM, cauda=3.5, manchete=["DEMITIDA", "PELA 
   D(577.0, 582.4, .6, "E eu não acho que a inteligência artificial tenha que ser, necessariamente, uma coisa ruim.", imagens=[(577.0, 315.05, 317.35, .6, 580.2), (580.2, 582.3, 586.3, .6)], frases=["E eu não acho que a", "inteligência artificial", "tenha que ser, necessariamente,", "uma coisa ruim."]),
   N("A ferramenta que tirou o trabalho dela também pode ajudar o negócio novo. E você pode fazer parecido. Pega uma coisa que já sabe fazer, acha uma pessoa que precisa disso, e pede ajuda à inteligência artificial para montar a oferta e o preço. Começa pequeno, sem largar tudo.",
     ("", "card", "A MESMA IA", "PODE", "AJUDAR"), ("E você pode", "@550,553,.6,1.3,250", "E VOCÊ", "TAMBÉM"), ("Pega uma coisa", "card", "1", "O QUE VOCÊ", "JÁ SABE"), ("acha uma pessoa", "card", "2", "QUEM", "PRECISA"), ("e pede ajuda", "card", "3", "OFERTA", "E PREÇO"), ("Começa pequeno", "card", "COMECE", "PEQUENO"), op="A ferramenta que"),
-  N("Tem curso grátis no inema ponto club, direto na internet. E me conta: se você fosse abrir um negócio amanhã, qual seria?",
-    ("", "card", "CURSO", "GRÁTIS", "INEMA.CLUB"), ("E me conta", "card", "E O SEU", "NEGÓCIO?"), op="Tem curso"),
+  N("Tem curso grátis no arckhe ponto club, direto na internet. E me conta: se você fosse abrir um negócio amanhã, qual seria?",
+    ("", "card", "CURSO", "GRÁTIS", "ARCKHÉ AI"), ("E me conta", "card", "E O SEU", "NEGÓCIO?"), op="Tem curso"),
  ])}

@@ -1,4 +1,4 @@
-# Motor de cada etapa do depoviral diário. Modelo/esforço por nível: ~/.config/inema/modelos.env (TOPO).
+# Motor de cada etapa do depoviral diário. Modelo/esforço por nível: ~/.config/arckhe/modelos.env (TOPO).
 # Só assinatura (Claude ou Codex). API fica desligada: exige autorização expressa do Nei para este projeto.
 versao: 1
 api:

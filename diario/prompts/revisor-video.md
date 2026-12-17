@@ -10,7 +10,7 @@ Lista de verificação:
 3. Algum texto cortado, por cima de outro, errado ou ilegível? (A legenda fixa do vídeo original pode aparecer ao fundo; só é defeito se atrapalhar a leitura.)
 4. Alguma cena mostra outra coisa que não o que está sendo dito, a ponto de confundir? Quadro preto, congelado ou vazio?
 5. O crédito da pessoa aparece quando ela fala, e a opinião do Nei está marcada como opinião?
-6. O cartão final tem a pergunta, inema.club e o crédito do vídeo original?
+6. O cartão final tem a pergunta, arckhe e o crédito do vídeo original?
 
 Responda SÓ em JSON:
 {"veredito": "aprovado" | "reprovado", "nota": 0-10, "defeitos": ["segundo — o quê"], "sugestoes": ["..."]}

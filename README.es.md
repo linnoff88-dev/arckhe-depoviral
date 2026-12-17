@@ -1,6 +1,6 @@
 # depoviral
 
-[![depoviral](guia/assets/banner-es.jpg)](https://inematds.github.io/depoviral/guia/es/)
+[![depoviral](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-depoviral/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 Español**
 
@@ -10,15 +10,15 @@ depoviral transforma el testimonio real de una persona, publicado en internet, e
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación + paso a paso) **https://inematds.github.io/depoviral/guia/es/**
+Guía completa (página de presentación + paso a paso) **https://linnoff88-dev.github.io/arckhe-depoviral/guia/es/**
 
 ## 🎬 Videos hechos con depoviral
 
 | Video | Canal | Enlace |
 |---|---|---|
-| "La IA destruyó mi futuro" (corto, 58 s) | INEMA FTD (lives3) | https://www.youtube.com/watch?v=E8Fvu1GKbuU |
-| "La IA destruyó mi futuro": 3 señales (2min35) | INEMA FTD (lives3) | https://www.youtube.com/watch?v=ajjtAqAT9ps |
-| Despedida por la IA, pero ahora emprendedora (1min17, doblado) | INEMA TDS (lives1) | https://www.youtube.com/watch?v=zKZDv3Xsmtc |
+| "La IA destruyó mi futuro" (corto, 58 s) | ARCKHÉ AI FTD (lives3) | https://www.youtube.com/watch?v=E8Fvu1GKbuU |
+| "La IA destruyó mi futuro": 3 señales (2min35) | ARCKHÉ AI FTD (lives3) | https://www.youtube.com/watch?v=ajjtAqAT9ps |
+| Despedida por la IA, pero ahora emprendedora (1min17, doblado) | ARCKHÉ AI (lives1) | https://www.youtube.com/watch?v=zKZDv3Xsmtc |
 
 <!-- casos:inicio -->
 
@@ -28,7 +28,7 @@ El testimonio original es de Emily Hong, ["La IA destruyó mi futuro en China, y
 
 ## Pídeselo a tu IA
 
-> Usa el proyecto https://github.com/inematds/depoviral para hacer un video de reacción de 1 minuto sobre este testimonio: <link>. Muéstrame primero el guion con los fragmentos textuales y el titular. Genera el avatar solo cuando te dé el visto bueno.
+> Usa el proyecto https://github.com/linnoff88-dev/arckhe-depoviral para hacer un video de reacción de 1 minuto sobre este testimonio: <link>. Muéstrame primero el guion con los fragmentos textuales y el titular. Genera el avatar solo cuando te dé el visto bueno.
 
 ## El formato (lo que funcionó)
 
@@ -80,14 +80,14 @@ Un caso nuevo por día, dos versiones, al mediodía (hora de Brasilia). 🤖 = `
 | 6 | Revisor del guion | compara con el testimonio completo; si hay otra causa además de la IA, hay que decirla | 🤖 |
 | 7 | Avatar, doblaje y montaje | estudio HeyGen; solo se doblan voces femeninas en inglés o español (la voz genérica es femenina); las demás conservan la voz original con subtítulos | ⚙️ |
 | 8 | Revisor del video | si no pasa, solo se corrige lo visual; la voz grabada no cambia | 🤖 |
-| 9 | Programar | entra en [yt-pub-x3](https://github.com/inematds/yt-pub-x3) para las 12:00 en `lives1` y `lives3` | ⚙️ |
+| 9 | Programar | entra en [yt-pub-x3](https://github.com/linnoff88-dev/yt-pub-x3) para las 12:00 en `lives1` y `lives3` | ⚙️ |
 | 10 | Después de publicar | `depoviral-conferir.timer` añade los enlaces a estos README y a la guía | ⚙️ |
 
 Un caso que no pasa se descarta y se intenta el siguiente (hasta 3). Sin video aprobado no se publica nada y se envía un aviso de fallo. Comandos: ver el [README en portugués](README.md).
 
 ## Instalación técnica
 
-**Requisitos (Linux):** Python 3.10+, Node 20+ con Playwright (Chromium), ffmpeg, [inemavox](https://github.com/inematds/inemavox) en `~/projetos/inemavox` (Whisper local y Chatterbox), un archivo de voz para el doblaje (variable `VOZ`; la ruta predeterminada apunta a la computadora del autor), una cuenta de HeyGen con la sesión del estudio iniciada (perfil del navegador) y `yt-pubx` para publicar. La fuente Montserrat Black está en `~/.local/share/fonts/`.
+**Requisitos (Linux):** Python 3.10+, Node 20+ con Playwright (Chromium), ffmpeg, [inemavox](https://github.com/linnoff88-dev/inemavox) en `~/projetos/inemavox` (Whisper local y Chatterbox), un archivo de voz para el doblaje (variable `VOZ`; la ruta predeterminada apunta a la computadora del autor), una cuenta de HeyGen con la sesión del estudio iniciada (perfil del navegador) y `yt-pubx` para publicar. La fuente Montserrat Black está en `~/.local/share/fonts/`.
 
 | Archivo | Qué hace |
 |---|---|
@@ -110,4 +110,4 @@ Para construirlo desde cero, consulta [PLAYBOOK.md](PLAYBOOK.md) (en portugués)
 
 MIT. El testimonio de cada edición pertenece a su autor. depoviral se limita a citar fragmentos con su crédito y enlace.
 
-Hecho en [INEMA.CLUB](https://inema.club).
+Hecho en [ARCKHÉ AI](https://arckhe).

@@ -37,11 +37,11 @@ Manchete do quadro 0: **ELA TRABALHAVA 8 HORAS E RECEBIA POR 2** (destaque: POR 
 | 4 | 20–31 | Nei | Oito horas com o cliente, duas pagas. E repara: ninguém demitiu a Emily. O cliente só foi chamando menos e pagando menos. Não foi falta de esforço dela, o trabalho é que mudou. |
 | 5 | 31–35 | Nei | Ela está recomeçando, agora com peças de jade. E olha o que ela diz: |
 | 6 | 35–43 | Emily, ~396–404 s | "El bambú, en cambio, resiste los vientos más fuertes porque sabe doblarse y adaptarse sin romperse" |
-| 7 | 43–56 | Nei | Você não precisa largar a sua profissão. Precisa usar a IA antes que o seu cliente use sem você. Tem curso grátis no inema ponto club, direto na internet. E se o seu trabalho mudasse amanhã, por onde você recomeçava? |
+| 7 | 43–56 | Nei | Você não precisa largar a sua profissão. Precisa usar a IA antes que o seu cliente use sem você. Tem curso grátis no arckhe ponto club, direto na internet. E se o seu trabalho mudasse amanhã, por onde você recomeçava? |
 
 Trechos dela: ~20 s de 653 s (~3% do original). Áudio original, legenda em PT, crédito fixo na tela e link na descrição.
 Os tempos de corte são da transcrição; ajustar no ouvido na montagem.
-Canais: lives7 e lives1 em PT; espanhol pela fila do Inema Espanhol (nela, os trechos da Emily já estão no idioma).
+Canais: lives7 e lives1 em PT; espanhol pela fila do ARCKHÉ AI Espanhol (nela, os trechos da Emily já estão no idioma).
 
 ## 4. O motor
 1. Entrada: link público ou arquivo enviado pela pessoa.
@@ -64,6 +64,6 @@ Canais: lives7 e lives1 em PT; espanhol pela fila do Inema Espanhol (nela, os tr
 - Depoimento enviado por aluno só entra com autorização por escrito guardada na edição.
 
 ## 6. Entrega
-Repo `inematds/depoviral` (README com o processo, PLAYBOOK.md, kit) → guia PT/EN/ES em `guia/` → piloto publicado
-→ card no portal → tópico no INEMA.VIBE + link no MENU.
+Repo `linnoff88-dev/depoviral` (README com o processo, PLAYBOOK.md, kit) → guia PT/EN/ES em `guia/` → piloto publicado
+→ card no portal → tópico no ARCKHÉ AI.VIBE + link no MENU.
 `ref/` (vídeo de terceiro, 459 MB) fica fora do git.

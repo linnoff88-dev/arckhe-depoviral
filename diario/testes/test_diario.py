@@ -9,7 +9,7 @@ PW = [dict(word=w, start=10 + i * .4, end=10.3 + i * .4) for i, w in enumerate("
 URL = "https://www.youtube.com/watch?v=x"
 ROT = '''
 PESSOA = dict(nome="Ana", data="01/12/2026")
-F = "<div>inema.club</div>"
+F = "<div>arckhe</div>"
 C = dict(tipo="clip", ini=10, fim=14, foco=.5, leg=[(10, "eu fui demitida")])
 def N(t): return dict(tipo="nei", fala=t, op=None, vis=[dict(de="", img="card", txt=["A"]), dict(de="depois disso", img="@20,23,.5", txt=[])])
 VIDEOS = {n: dict(fim=F, manchete=["A", "B"], faixas=[], blocos=[C, N(n + " ela conta a história dela e depois disso " + "segue a vida com calma " * 45)]) for n in ("lives1", "lives3")}
@@ -22,7 +22,7 @@ class T(unittest.TestCase):
         (self.e / "ref/info.json").write_text(json.dumps(dict(url=URL, canal="Canal da Ana"))); (self.e / "ref/palavras.json").write_text(json.dumps(PW))
         (self.e / "BRIEF.md").write_text("x"); (self.e / "roteiro.py").write_text(ROT)
         self.fatos([dict(seg=10, literal="fui demitido pela inteligência artificial", uso="manchete")])
-        self.pub = {n: dict(titulo=f"Um título bem claro {n}", descricao=f"{URL} https://inema.club Canal da Ana") for n in d.CANAIS}; self.grava_pub()
+        self.pub = {n: dict(titulo=f"Um título bem claro {n}", descricao=f"{URL} https://arckhe Canal da Ana") for n in d.CANAIS}; self.grava_pub()
         p = mock.patch.object(d.whisper, "dur", return_value=300.0); p.start(); self.addCleanup(p.stop)
     def fatos(self, f): (self.e / "fatos.json").write_text(json.dumps(f))
     def grava_pub(self): (self.e / "pub.json").write_text(json.dumps(self.pub))
@@ -33,7 +33,7 @@ class T(unittest.TestCase):
     def test_frase_em_outro_segundo_reprova(self):
         self.fatos([dict(seg=200, literal="fui demitido pela inteligência artificial", uso="manchete")]); self.assertIn("não está na transcrição", " ".join(d.validar(self.e)))
     def test_descricao_sem_credito_reprova(self):
-        self.pub["lives1"]["descricao"] = "https://inema.club"; self.grava_pub(); self.assertIn("link do vídeo original", " ".join(d.validar(self.e)))
+        self.pub["lives1"]["descricao"] = "https://arckhe"; self.grava_pub(); self.assertIn("link do vídeo original", " ".join(d.validar(self.e)))
     def test_mesmo_titulo_reprova(self):
         self.pub["lives1"]["titulo"] = self.pub["lives3"]["titulo"]; self.grava_pub(); self.assertIn("mesmo título", " ".join(d.validar(self.e)))
     def test_visual_fora_da_fala_reprova(self):

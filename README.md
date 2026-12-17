@@ -1,6 +1,6 @@
 # depoviral
 
-[![depoviral](guia/assets/banner.jpg)](https://inematds.github.io/depoviral/guia/)
+[![depoviral](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-depoviral/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,15 +10,15 @@ O depoviral transforma o depoimento real de uma pessoa, publicado na internet, n
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/depoviral/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-depoviral/guia/**
 
 ## 🎬 Vídeos feitos com o depoviral
 
 | Vídeo | Canal | Link |
 |---|---|---|
-| "A IA destruiu meu futuro" (curto, 58 s) | INEMA FTD (lives3) | https://www.youtube.com/watch?v=E8Fvu1GKbuU |
-| "A IA destruiu meu futuro": 3 sinais (2min35) | INEMA FTD (lives3) | https://www.youtube.com/watch?v=ajjtAqAT9ps |
-| Demitida pela IA, mas agora empreendedora (1min17, dublado) | INEMA TDS (lives1) | https://www.youtube.com/watch?v=zKZDv3Xsmtc |
+| "A IA destruiu meu futuro" (curto, 58 s) | ARCKHÉ AI FTD (lives3) | https://www.youtube.com/watch?v=E8Fvu1GKbuU |
+| "A IA destruiu meu futuro": 3 sinais (2min35) | ARCKHÉ AI FTD (lives3) | https://www.youtube.com/watch?v=ajjtAqAT9ps |
+| Demitida pela IA, mas agora empreendedora (1min17, dublado) | ARCKHÉ AI (lives1) | https://www.youtube.com/watch?v=zKZDv3Xsmtc |
 
 <!-- casos:inicio -->
 
@@ -28,7 +28,7 @@ Depoimento de origem: Emily Hong, ["La IA destruyó mi futuro en China, y la de 
 
 ## Peça para a sua IA
 
-> Use o projeto https://github.com/inematds/depoviral para fazer um vídeo de react de 1 minuto sobre este depoimento: <link>. Mostre primeiro o roteiro com os trechos literais e a manchete, e só gere o avatar depois do meu OK.
+> Use o projeto https://github.com/linnoff88-dev/arckhe-depoviral para fazer um vídeo de react de 1 minuto sobre este depoimento: <link>. Mostre primeiro o roteiro com os trechos literais e a manchete, e só gere o avatar depois do meu OK.
 
 ## O formato (o que deu certo)
 
@@ -80,7 +80,7 @@ Pedido do Nei em 17/12/2026: um caso novo por dia, duas versões, meio-dia. 🤖
 | 6 | Revisor do roteiro | compara com o depoimento inteiro; outra causa além da IA tem de ser dita | 🤖 |
 | 7 | Avatar, dublagem e montagem | estúdio HeyGen; dublagem só de voz feminina em inglês ou espanhol (a voz genérica é feminina); os outros ficam com a voz original e legenda | ⚙️ |
 | 8 | Revisor do vídeo | reprovou → corrige só o visual, a fala gravada não muda | 🤖 |
-| 9 | Marcar | entra no [yt-pub-x3](https://github.com/inematds/yt-pub-x3) com hora marcada: 12:00, `lives1` e `lives3` | ⚙️ |
+| 9 | Marcar | entra no [yt-pub-x3](https://github.com/linnoff88-dev/yt-pub-x3) com hora marcada: 12:00, `lives1` e `lives3` | ⚙️ |
 | 10 | Depois de publicar | `depoviral-conferir.timer` (12h às 15h) põe os links nestes READMEs e no guia | ⚙️ |
 
 Caso que não passa é descartado e a rodada tenta o seguinte (até 3). Sem vídeo aprovado, nada é publicado e o bot v3 recebe "Falhou". Acompanhar: painel do x3 → **Geração** → Depoviral.
@@ -96,7 +96,7 @@ systemctl --user enable --now depoviral-diario.timer depoviral-conferir.timer
 
 ## Instalação técnica
 
-**Pré-requisitos (Linux):** Python 3.10+, Node 20+ com Playwright (Chromium), ffmpeg, o [inemavox](https://github.com/inematds/inemavox) em `~/projetos/inemavox` (Whisper local e Chatterbox), um arquivo de voz para a dublagem (variável `VOZ`; o padrão aponta para o computador do autor), conta HeyGen com o estúdio logado (perfil do navegador), e o `yt-pubx` para publicar. A fonte Montserrat Black fica em `~/.local/share/fonts/`.
+**Pré-requisitos (Linux):** Python 3.10+, Node 20+ com Playwright (Chromium), ffmpeg, o [inemavox](https://github.com/linnoff88-dev/inemavox) em `~/projetos/inemavox` (Whisper local e Chatterbox), um arquivo de voz para a dublagem (variável `VOZ`; o padrão aponta para o computador do autor), conta HeyGen com o estúdio logado (perfil do navegador), e o `yt-pubx` para publicar. A fonte Montserrat Black fica em `~/.local/share/fonts/`.
 
 | Arquivo | O que faz |
 |---|---|
@@ -119,4 +119,4 @@ Construir do zero: [PLAYBOOK.md](PLAYBOOK.md).
 
 MIT. O depoimento de cada edição pertence ao seu autor; o depoviral só cita trechos com crédito e link.
 
-Feito no [INEMA.CLUB](https://inema.club).
+Feito no [ARCKHÉ AI](https://arckhe).

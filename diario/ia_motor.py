@@ -135,13 +135,13 @@ def recusa_cota_claude(stdout, agora=None):
 
 
 # Níveis do modelos.env (24/11/2026): `modelo: TOPO|EXECUTOR|SUPER|MENOR` lê o modelo da fonte única
-# ~/.config/inema/modelos.env; `esforco:` igual ao nível (ou ausente) lê o *_EFFORT. Trocar lá muda todos os sistemas.
+# ~/.config/arckhe/modelos.env; `esforco:` igual ao nível (ou ausente) lê o *_EFFORT. Trocar lá muda todos os sistemas.
 NIVEIS = ('SUPER', 'TOPO', 'EXECUTOR', 'MENOR')
 PREFIXO_NIVEL = {'codex': 'CODEX', 'claude': 'CLAUDE', 'anthropic': 'CLAUDE', 'openrouter': 'OPENROUTER'}
 
 
 def _modelos_env():
-    p = Path(os.environ.get('INEMA_MODELOS_ENV', Path.home()/'.config/inema/modelos.env')).expanduser()
+    p = Path(os.environ.get('INEMA_MODELOS_ENV', Path.home()/'.config/arckhe/modelos.env')).expanduser()
     v = {}
     for linha in p.read_text().splitlines():
         linha = linha.strip()
@@ -262,7 +262,7 @@ def comando(c, ferramentas='', agente=False, saida=None):
            '-o', str(saida)]
     if agente and ferramentas:
         # MCP é executado pelo conector; não precisa liberar shell/escrita local.
-        servidor = c.get('mcp_servidor', 'metricool-inematds')
+        servidor = c.get('mcp_servidor', 'metricool-linnoff88-dev')
         metodos = [t.split('__')[-1] for t in ferramentas.split() if t.startswith('mcp__')]
         if not metodos or any(m not in {'getBrandSettings', 'getScheduledPosts', 'createScheduledPost', 'updateScheduledPost'} for m in metodos):
             raise ValueError('Ferramentas MCP fora do contrato Metricool')
@@ -407,7 +407,7 @@ def chamar_api(c, api, prompt, imagens):
 def rodar_assinatura(c, prompt, pasta, imagens, ferramentas, agente, evento):
     """Uma tentativa num CLI de assinatura. Trava conferida antes; recusa estruturada de cota grava a trava."""
     cota_conferir(c)
-    with tempfile.TemporaryDirectory(prefix='inema-ia-') as tmp:
+    with tempfile.TemporaryDirectory(prefix='arckhe-ia-') as tmp:
         out = Path(tmp)/'resposta.txt'
         cmd = comando(c, ferramentas, agente, out)
         if c['motor'] == 'codex' and imagens:
@@ -452,10 +452,10 @@ def executar(etapa, pedido, pasta, *, arquivos=(), imagens=(), ferramentas='', a
     imagens = [Path(p).resolve() for p in imagens]
     prompt = pedido
     if c.get('capacidade') == 'mcp':
-        servidor = c.get('mcp_servidor', 'metricool-inematds')
+        servidor = c.get('mcp_servidor', 'metricool-linnoff88-dev')
         prompt = ('Use exclusivamente o MCP ' + servidor + '. Não use shell nem leia credenciais. '
                   'O conteúdo dos arquivos necessários é anexado pelo executor. Antes de qualquer '
-                  'agendamento, confirme getBrandSettings ownerUsername=' + c.get('conta', 'inematds@gmail.com') + '. '
+                  'agendamento, confirme getBrandSettings ownerUsername=' + c.get('conta', 'linnoff88-dev@gmail.com') + '. '
                   'Conta diferente, ferramentas ausentes ou identidade não comprovada: responda '
                   'JSON {"ok":false,"erro":"conta/conector não confirmado"} e não publique.\n\n' + prompt)
     for p in arquivos:

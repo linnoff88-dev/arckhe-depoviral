@@ -1,6 +1,6 @@
 # depoviral
 
-[![depoviral](guia/assets/banner-en.jpg)](https://inematds.github.io/depoviral/guia/en/)
+[![depoviral](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-depoviral/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 English · 🇪🇸 [Español](README.es.md)**
 
@@ -10,15 +10,15 @@ depoviral turns a real person’s story shared online into a vertical reaction v
 
 ## 📖 User guide
 
-Full guide (landing page and step-by-step instructions): **https://inematds.github.io/depoviral/guia/en/**
+Full guide (landing page and step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-depoviral/guia/en/**
 
 ## 🎬 Videos made with depoviral
 
 | Video | Channel | Link |
 |---|---|---|
-| "AI destroyed my future" (short, 58 s) | INEMA FTD (lives3) | https://www.youtube.com/watch?v=E8Fvu1GKbuU |
-| "AI destroyed my future": 3 signs (2 min 35 s) | INEMA FTD (lives3) | https://www.youtube.com/watch?v=ajjtAqAT9ps |
-| Fired by AI, but now an entrepreneur (1 min 17 s, dubbed) | INEMA TDS (lives1) | https://www.youtube.com/watch?v=zKZDv3Xsmtc |
+| "AI destroyed my future" (short, 58 s) | ARCKHÉ AI FTD (lives3) | https://www.youtube.com/watch?v=E8Fvu1GKbuU |
+| "AI destroyed my future": 3 signs (2 min 35 s) | ARCKHÉ AI FTD (lives3) | https://www.youtube.com/watch?v=ajjtAqAT9ps |
+| Fired by AI, but now an entrepreneur (1 min 17 s, dubbed) | ARCKHÉ AI (lives1) | https://www.youtube.com/watch?v=zKZDv3Xsmtc |
 
 <!-- casos:inicio -->
 
@@ -28,7 +28,7 @@ Original story by Emily Hong, ["La IA destruyó mi futuro en China, y la de much
 
 ## Ask your AI
 
-> Use the project at https://github.com/inematds/depoviral to make a 1-minute reaction video about this story: <link>. Show me the script with the verbatim excerpts and the headline first, and wait for my approval before generating the avatar.
+> Use the project at https://github.com/linnoff88-dev/arckhe-depoviral to make a 1-minute reaction video about this story: <link>. Show me the script with the verbatim excerpts and the headline first, and wait for my approval before generating the avatar.
 
 ## The format (what worked)
 
@@ -80,14 +80,14 @@ One new case per day, two versions, at noon (Brasília time). 🤖 = `claude -p`
 | 6 | Script reviewer | compares with the whole testimonial; any cause other than AI must be mentioned | 🤖 |
 | 7 | Avatar, dubbing, editing | HeyGen studio; only female voices in English or Spanish are dubbed (the generic voice is female); the others keep the original voice with subtitles | ⚙️ |
 | 8 | Video reviewer | if it fails, only the visuals are corrected; the recorded speech does not change | 🤖 |
-| 9 | Schedule | goes to [yt-pub-x3](https://github.com/inematds/yt-pub-x3) for 12:00 on `lives1` and `lives3` | ⚙️ |
+| 9 | Schedule | goes to [yt-pub-x3](https://github.com/linnoff88-dev/yt-pub-x3) for 12:00 on `lives1` and `lives3` | ⚙️ |
 | 10 | After publishing | `depoviral-conferir.timer` adds the links to these READMEs and to the guide | ⚙️ |
 
 A case that fails is discarded and the next one is tried (up to 3). With no approved video, nothing is published and a failure alert is sent. Commands: see the [Portuguese README](README.md).
 
 ## Technical setup
 
-**Prerequisites (Linux):** Python 3.10+, Node 20+ with Playwright (Chromium), ffmpeg, [inemavox](https://github.com/inematds/inemavox) in `~/projetos/inemavox` (local Whisper and Chatterbox), a voice file for dubbing (set with `VOZ`, which defaults to a path on the author’s computer), a browser profile signed in to HeyGen Studio, and `yt-pubx` for publishing. The Montserrat Black font is in `~/.local/share/fonts/`.
+**Prerequisites (Linux):** Python 3.10+, Node 20+ with Playwright (Chromium), ffmpeg, [inemavox](https://github.com/linnoff88-dev/inemavox) in `~/projetos/inemavox` (local Whisper and Chatterbox), a voice file for dubbing (set with `VOZ`, which defaults to a path on the author’s computer), a browser profile signed in to HeyGen Studio, and `yt-pubx` for publishing. The Montserrat Black font is in `~/.local/share/fonts/`.
 
 | File | What it does |
 |---|---|
@@ -110,4 +110,4 @@ Build from scratch: [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese).
 
 MIT. The original story in each edition belongs to its creator. depoviral quotes excerpts with attribution and a link to the source.
 
-Made at [INEMA.CLUB](https://inema.club).
+Made at [ARCKHÉ AI](https://arckhe).

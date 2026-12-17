@@ -82,10 +82,10 @@ for n, b in enumerate(v["blocos"]):
                    "-frames:v", a["n"], "-q:v", "2", dv / "%05d.jpg"); a["dir"] = f"file://{dv}/"
             a["op"] = op is not None and a["t"] >= op - .3
             if a["img"] == "relogio": a["vira"] = round(next(pos[j] for j in range(len(nw)) if pos[j] > a["t"] and nw[j] in whisper.norm("duas")) - a["t"], 3)
-        # a fala diz "inema ponto club"; a legenda mostra inema.club
+        # a fala diz "arckhe ponto club"; a legenda mostra arckhe
         for j in range(len(W) - 3, -1, -1):
-            if nw[j:j + 3] == ["inema", "ponto", "club"]:
-                W = W[:j] + ["inema.club" + W[j + 2][4:]] + W[j + 3:]; pos = pos[:j + 1] + pos[j + 3:]; fi = fi[:j] + fi[j + 2:]
+            if nw[j:j + 3] == ["arckhe", "ponto", "club"]:
+                W = W[:j] + ["arckhe" + W[j + 2][4:]] + W[j + 3:]; pos = pos[:j + 1] + pos[j + 3:]; fi = fi[:j] + fi[j + 2:]
         kar, g = [], []
         for j, w in enumerate(W):
             if g and len(" ".join([x[0] for x in g] + [w])) > 18: kar.append(dict(t0=g[0][1], t1=g[-1][2], p=g)); g = []   # cabe em 1 linha
